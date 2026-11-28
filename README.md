@@ -1,4 +1,6 @@
 # Timesheet Generator (Clockify CSV → Excel)
+<img width="1920" height="2082" alt="image" src="https://github.com/user-attachments/assets/31cc1a54-085e-40b9-a06a-952ff33c85dd" />
+
 
 Aplikasi Next.js untuk mengubah export CSV Clockify menjadi timesheet Excel dengan format
 "Timesheet Report - <Nama> - Vlink - <Bulan>.xlsx" (Summary, Daily Work Status, Working Time,
